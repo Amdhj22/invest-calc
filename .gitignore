@@ -1,6 +1,9 @@
 # Binary
 investment-calc
 
+# VHS recording artifacts
+*.tape
+
 # Go build cache
 /vendor/
 

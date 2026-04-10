@@ -11,19 +11,7 @@ A terminal-based compound interest calculator built with [Bubble Tea v2](https:/
 
 ## Demo
 
-```
-╭────────────────────────────────────────────────────────────────────────────────────╮
-│                                                                                    │
-│   Investment Calculator                                                            │
-│                                                                                    │
-│   > Amount                                                                         │
-│   10000                                                                            │
-│                                                                                    │
-│   Additional                                                                       │
-│   500                                                                              │
-│   ...                                                                              │
-╰────────────────────────────────────────────────────────────────────────────────────╯
-```
+![demo](demo.gif)
 
 ## Installation
 
