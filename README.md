@@ -45,7 +45,7 @@ go run .
 | Field      | Description                          | Constraints        |
 |------------|--------------------------------------|--------------------|
 | Amount     | Initial investment                   | > 0                |
-| Additional | Monthly additional contribution      | ≥ 0                |
+| Additional | Annual additional contribution      | ≥ 0                |
 | Years      | Investment period                    | 1 – 50             |
 | Rate       | Annual interest rate (%)             | 0 – 100            |
 
